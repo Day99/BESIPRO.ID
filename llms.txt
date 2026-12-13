@@ -35,3 +35,6 @@
 - [Smart Pole](https://besipro.id/produk/smart-pole/): Fabrikasi smart pole — tiang multifungsi yang dapat memadukan lampu jalan, CCTV, LED display, sensor IoT, atau panel surya — untuk kota dan kawasan.
 - [Hot Dip Galvanizing](https://besipro.id/produk/hot-dip-galvanizing/): Layanan hot dip galvanizing (galvanis celup panas) standar SNI untuk proteksi korosi jangka panjang material baja di lingkungan ekstrem — celup zinc bath sekitar 450°C.
 - [Fabrikasi Baja Custom](https://besipro.id/produk/fabrikasi-custom/): Fabrikasi baja custom sesuai drawing atau spesifikasi teknis Anda — dari review engineering hingga produksi — untuk kebutuhan struktur yang tidak tersedia sebagai produk standar.
+
+## Teks lengkap
+- https://besipro.id/llms-full.txt — isi semua halaman produk/layanan dalam teks biasa.
