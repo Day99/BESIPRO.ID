@@ -38,3 +38,6 @@
 
 ## Teks lengkap
 - https://besipro.id/llms-full.txt — isi semua halaman produk/layanan dalam teks biasa.
+
+## Company profile
+- https://besipro.id/besipro-compro.pdf — company profile BESIPRO.ID (PDF)
